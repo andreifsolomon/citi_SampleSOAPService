@@ -1,0 +1,9 @@
+com\example\citi_SampleSOAPService\user\User.class
+com\example\demo\DemoApplication.class
+com\example\citi_SampleSOAPService\UserService.class
+com\example\citi_SampleSOAPService\user\GetUserRequest.class
+com\example\citi_SampleSOAPService\user\ObjectFactory.class
+com\example\citi_SampleSOAPService\user\package-info.class
+com\example\citi_SampleSOAPService\user\GetUserResponse.class
+com\example\citi_SampleSOAPService\WebServiceConfig.class
+com\example\citi_SampleSOAPService\UserEndpoint.class
